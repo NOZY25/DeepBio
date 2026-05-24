@@ -1,0 +1,8 @@
+streamlit
+requests
+py3Dmol
+stmol
+pandas
+numpy
+google-generativeai
+rdkit
